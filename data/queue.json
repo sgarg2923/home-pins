@@ -1971,12 +1971,12 @@
     "pin_id": "343118065388098855",
     "posted_on": "2026-11-23",
     "metrics": {
-      "IMPRESSION": 3,
+      "IMPRESSION": 4,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 3
+    "measured_on": "2026-11-29",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2003,12 +2003,12 @@
     "pin_id": "343118065388098859",
     "posted_on": "2026-11-23",
     "metrics": {
-      "IMPRESSION": 3,
+      "IMPRESSION": 4,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 3
+    "measured_on": "2026-11-29",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2035,12 +2035,12 @@
     "pin_id": "343118065388098865",
     "posted_on": "2026-11-23",
     "metrics": {
-      "IMPRESSION": 3,
+      "IMPRESSION": 4,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 3
+    "measured_on": "2026-11-29",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2067,12 +2067,12 @@
     "pin_id": "343118065388105478",
     "posted_on": "2026-11-24",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 3
+    "measured_on": "2026-11-29",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2099,12 +2099,12 @@
     "pin_id": "343118065388105491",
     "posted_on": "2026-11-24",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 2
+    "measured_on": "2026-11-29",
+    "measures": 3
   },
   {
     "store": "amazon",
@@ -2131,12 +2131,12 @@
     "pin_id": "343118065388105503",
     "posted_on": "2026-11-24",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 2
+    "measured_on": "2026-11-29",
+    "measures": 3
   },
   {
     "store": "amazon",
@@ -2163,12 +2163,12 @@
     "pin_id": "343118065388108397",
     "posted_on": "2026-11-24",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 2
+    "measured_on": "2026-11-29",
+    "measures": 3
   },
   {
     "store": "amazon",
@@ -2195,12 +2195,12 @@
     "pin_id": "343118065388108402",
     "posted_on": "2026-11-24",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 2
+    "measured_on": "2026-11-29",
+    "measures": 3
   },
   {
     "store": "amazon",
@@ -2227,12 +2227,12 @@
     "pin_id": "343118065388114795",
     "posted_on": "2026-11-25",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 1
+    "measured_on": "2026-11-29",
+    "measures": 2
   },
   {
     "store": "amazon",
@@ -2259,12 +2259,12 @@
     "pin_id": "343118065388114798",
     "posted_on": "2026-11-25",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 1
+    "measured_on": "2026-11-29",
+    "measures": 2
   },
   {
     "store": "amazon",
@@ -2291,12 +2291,12 @@
     "pin_id": "343118065388114803",
     "posted_on": "2026-11-25",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 1
+    "measured_on": "2026-11-29",
+    "measures": 2
   },
   {
     "store": "amazon",
@@ -2323,12 +2323,12 @@
     "pin_id": "343118065388119066",
     "posted_on": "2026-11-25",
     "metrics": {
-      "IMPRESSION": 0,
+      "IMPRESSION": 1,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-28",
-    "measures": 1
+    "measured_on": "2026-11-29",
+    "measures": 2
   },
   {
     "store": "amazon",
@@ -2353,7 +2353,14 @@
     "overlay_text": "Colorful art projects",
     "scene": "lifestyle",
     "pin_id": "343118065388121642",
-    "posted_on": "2026-11-26"
+    "posted_on": "2026-11-26",
+    "metrics": {
+      "IMPRESSION": 1,
+      "PIN_CLICK": 0,
+      "SAVE": 0
+    },
+    "measured_on": "2026-11-29",
+    "measures": 1
   },
   {
     "store": "amazon",
@@ -2378,6 +2385,13 @@
     "overlay_text": "Big art projects",
     "scene": "lifestyle",
     "pin_id": "343118065388121649",
-    "posted_on": "2026-11-26"
+    "posted_on": "2026-11-26",
+    "metrics": {
+      "IMPRESSION": 1,
+      "PIN_CLICK": 0,
+      "SAVE": 0
+    },
+    "measured_on": "2026-11-29",
+    "measures": 1
   }
 ]
