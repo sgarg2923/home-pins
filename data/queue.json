@@ -2231,8 +2231,8 @@
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-30",
-    "measures": 3
+    "measured_on": "2026-12-01",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2259,12 +2259,12 @@
     "pin_id": "343118065388114798",
     "posted_on": "2026-11-25",
     "metrics": {
-      "IMPRESSION": 2,
+      "IMPRESSION": 3,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-30",
-    "measures": 3
+    "measured_on": "2026-12-01",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2291,12 +2291,12 @@
     "pin_id": "343118065388114803",
     "posted_on": "2026-11-25",
     "metrics": {
-      "IMPRESSION": 2,
+      "IMPRESSION": 3,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-30",
-    "measures": 3
+    "measured_on": "2026-12-01",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2323,12 +2323,12 @@
     "pin_id": "343118065388119066",
     "posted_on": "2026-11-25",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-30",
-    "measures": 3
+    "measured_on": "2026-12-01",
+    "measures": 4
   },
   {
     "store": "amazon",
@@ -2355,12 +2355,12 @@
     "pin_id": "343118065388121642",
     "posted_on": "2026-11-26",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-30",
-    "measures": 2
+    "measured_on": "2026-12-01",
+    "measures": 3
   },
   {
     "store": "amazon",
@@ -2387,11 +2387,11 @@
     "pin_id": "343118065388121649",
     "posted_on": "2026-11-26",
     "metrics": {
-      "IMPRESSION": 1,
+      "IMPRESSION": 2,
       "PIN_CLICK": 0,
       "SAVE": 0
     },
-    "measured_on": "2026-11-30",
-    "measures": 2
+    "measured_on": "2026-12-01",
+    "measures": 3
   }
 ]
