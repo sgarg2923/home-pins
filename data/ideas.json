@@ -1,10 +1,10 @@
 {
   "generated": "2026-11-29",
-  "last_try": "2026-11-29",
-  "status": "ok",
+  "last_try": "2026-12-06",
+  "status": "blocked",
   "region": "US",
   "window": "12 months",
-  "note": "Search-demand signal from Google Trends and autocomplete. This is NOT sales data.",
+  "note": "Google Trends did not answer (rate limit). Previous ideas kept. Will try again next week.",
   "ideas": [
     {
       "keyword": "chore chart",
