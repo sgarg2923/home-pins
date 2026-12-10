@@ -46,7 +46,7 @@
   },
   "message": "No product was added: all 45 usable products in the CSV are already added. Upload new products to inbox/manual_products.csv (dashboard > CSV editor).",
   "pins": {
-    "updated": "2026-12-10 13:17:54",
+    "updated": "2026-12-11 04:53:12",
     "posted_today": [],
     "pending": 0,
     "failed": 0,
