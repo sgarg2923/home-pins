@@ -46,10 +46,10 @@
   },
   "message": "No product was added: all 45 usable products in the CSV are already added. Upload new products to inbox/manual_products.csv (dashboard > CSV editor).",
   "pins": {
-    "updated": "2026-12-11 04:53:12",
+    "updated": "2026-12-11 14:50:34",
     "posted_today": [],
     "pending": 0,
     "failed": 0,
-    "error": ""
+    "error": "Pinterest says the board id 343118134050391165 is not valid for this token (HTTP 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}). Put one of YOUR board ids in the GitHub secret PINTEREST_BOARD_ID. Your boards: could not list boards (token needs boards:read)"
   }
 }
