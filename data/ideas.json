@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13",
-  "last_try": "2026-12-13",
+  "generated": "2026-12-20",
+  "last_try": "2026-12-20",
   "status": "ok",
   "region": "US",
   "window": "12 months",
@@ -8,17 +8,18 @@
   "ideas": [
     {
       "keyword": "subscription tracker",
-      "score": 57.3,
-      "level": 1.11,
-      "momentum": 1.2,
+      "score": 59.9,
+      "level": 1.19,
+      "momentum": 1.21,
       "peak_month": "April",
       "type": "Trackers",
       "idea": "Subscription and bill tracker",
       "rising": [
-        "best fitness tracker without subscription",
-        "best gps tracker for car without subscription",
-        "gps tracker without subscription",
-        "dog tracker without subscription"
+        "oura ring subscription cost",
+        "fitbit inspire 3",
+        "fitbit charge 6",
+        "google fitbit air",
+        "rocket money"
       ],
       "suggestions": [
         "subscription tracker app",
@@ -27,21 +28,23 @@
         "subscription tracker google sheets",
         "subscription tracker template",
         "subscription tracker printable",
-        "subscription tracker template excel free",
-        "subscription tracker life360"
+        "subscription tracker life360",
+        "subscription tracker template excel free"
       ]
     },
     {
       "keyword": "chore chart",
-      "score": 44.9,
-      "level": 0.93,
-      "momentum": 0.85,
+      "score": 42.0,
+      "level": 0.88,
+      "momentum": 0.78,
       "peak_month": "April",
       "type": "Trackers",
       "idea": "Family chore chart",
       "rising": [
-        "weekly chore chart template",
         "teen chore chart",
+        "melissa and doug chore chart",
+        "chore chart for 6 year old",
+        "dry erase chore chart",
         "chore chart ideas"
       ],
       "suggestions": [
@@ -57,18 +60,18 @@
     },
     {
       "keyword": "savings challenge",
-      "score": 38.0,
-      "level": 0.64,
-      "momentum": 0.94,
+      "score": 39.3,
+      "level": 0.65,
+      "momentum": 0.99,
       "peak_month": "December",
       "type": "Trackers",
       "idea": "Savings challenge printables",
       "rising": [
+        "you want to start building an emergency fund. what is one challenge you anticipate that could get in the way? what is a possible solution?",
         "2027 friday savings challenge",
-        "5 000 savings challenge",
-        "a good rule is to spend no more than 25–30% of your income on housing.",
-        "hero world challenge",
-        "you want to start building an emergency fund. what is one challenge you anticipate that could get in the way? what is a possible solution?"
+        "5000 savings challenge printable",
+        "$1000 savings challenge",
+        "26 week savings challenge"
       ],
       "suggestions": [
         "savings challenge printable pdf free download",
@@ -82,10 +85,79 @@
       ]
     },
     {
+      "keyword": "habit tracker printable",
+      "score": 38.0,
+      "level": 0.08,
+      "momentum": 1.78,
+      "peak_month": "December",
+      "type": "Trackers",
+      "idea": "Habit tracker bundle",
+      "rising": [
+        "monthly habit tracker printable",
+        "daily habit tracker printable"
+      ],
+      "suggestions": [
+        "habit tracker printable free",
+        "habit tracker printable pdf",
+        "habit tracker printable pdf free download",
+        "habit tracker printable weekly",
+        "habit tracker printable free pdf",
+        "habit tracker printable template",
+        "habit tracker printable atomic habits",
+        "habit tracker printable a4"
+      ]
+    },
+    {
+      "keyword": "meal planner printable",
+      "score": 31.2,
+      "level": 0.04,
+      "momentum": 1.5,
+      "peak_month": "March",
+      "type": "Planners",
+      "idea": "Weekly meal planner and grocery list",
+      "rising": [
+        "weekly meal planner",
+        "free printable meal planner"
+      ],
+      "suggestions": [
+        "meal planner printable free",
+        "meal planner printable pdf",
+        "meal planner printable free pdf",
+        "meal planner printable monthly",
+        "meal planner printable weekly",
+        "meal plan printable",
+        "meal plan printable free",
+        "meal plan printable pdf"
+      ]
+    },
+    {
+      "keyword": "cash envelope",
+      "score": 30.6,
+      "level": 0.4,
+      "momentum": 0.93,
+      "peak_month": "April",
+      "type": "Trackers",
+      "idea": "Cash envelope and savings challenge binder",
+      "rising": [
+        "sara is a server at a restaurant and most of her pay is in cash. she's used to dealing with cash and has a system where she divides her money into different envelopes each month. she has one envelope for rent, one for groceries, one for gas, etc. at the end of each month, she takes one envelope for savings and deposits it into her savings account. what money management strategy is sara using?",
+        "cash envelope budget"
+      ],
+      "suggestions": [
+        "cash envelopes",
+        "cash envelope wallet",
+        "cash envelope system",
+        "cash envelopes for budgeting",
+        "cash envelopes for gifts",
+        "cash envelopes near me",
+        "cash envelope binder",
+        "cash envelope template"
+      ]
+    },
+    {
       "keyword": "undated planner",
-      "score": 32.2,
-      "level": 0.44,
-      "momentum": 0.95,
+      "score": 29.0,
+      "level": 0.4,
+      "momentum": 0.85,
       "peak_month": "April",
       "type": "Planners",
       "idea": "Undated weekly planner",
@@ -95,86 +167,22 @@
         "undated planner notebook",
         "undated planner weekly",
         "undated planner nearby",
-        "undated planner amazon",
         "undated planner spiral bound",
+        "undated planner amazon",
         "undated planner inserts",
-        "undated planner weekly monthly"
-      ]
-    },
-    {
-      "keyword": "bi weekly budget",
-      "score": 31.2,
-      "level": 0.04,
-      "momentum": 1.5,
-      "peak_month": "December",
-      "type": "Planners",
-      "idea": "Bi-weekly paycheck budget planner",
-      "rising": [],
-      "suggestions": [
-        "bi weekly budget template",
-        "bi weekly budget template google sheets",
-        "bi weekly budget planner",
-        "bi weekly budget template excel",
-        "bi weekly budgeting app",
-        "bi weekly budget template free",
-        "bi weekly budget calculator",
-        "bi weekly budget template excel free"
-      ]
-    },
-    {
-      "keyword": "cash envelope",
-      "score": 26.9,
-      "level": 0.35,
-      "momentum": 0.82,
-      "peak_month": "April",
-      "type": "Trackers",
-      "idea": "Cash envelope and savings challenge binder",
-      "rising": [
-        "cash envelope budget"
-      ],
-      "suggestions": [
-        "cash envelopes",
-        "cash envelope wallet",
-        "cash envelope system",
-        "cash envelope budget",
-        "cash envelope binder",
-        "cash envelopes for gifts",
-        "cash envelopes near me",
-        "cash envelope template"
-      ]
-    },
-    {
-      "keyword": "weekly planner printable",
-      "score": 26.4,
-      "level": 0.16,
-      "momentum": 1.08,
-      "peak_month": "April",
-      "type": "Planners",
-      "idea": "Weekly planner",
-      "rising": [
-        "weekly planner printable pdf free",
-        "weekly meal planner printable"
-      ],
-      "suggestions": [
-        "weekly planner printable pdf free",
-        "weekly planner printable free",
-        "weekly planner printable pdf",
-        "weekly planner printable with time slots",
-        "weekly planner printable template",
-        "weekly planner printable hourly",
-        "weekly planner printable out",
-        "weekly planner printable pdf free download"
+        "undated planner barnes and noble"
       ]
     },
     {
       "keyword": "paycheck budget",
-      "score": 26.2,
-      "level": 0.42,
-      "momentum": 0.68,
+      "score": 28.4,
+      "level": 0.46,
+      "momentum": 0.73,
       "peak_month": "April",
       "type": "Planners",
       "idea": "Paycheck-to-paycheck budget planner",
       "rising": [
+        "which of the following is something you would not expect to see withheld from your paycheck? a. federal income tax b. state income tax c. sales tax d. social security",
         "how to budget your paycheck"
       ],
       "suggestions": [
@@ -185,39 +193,39 @@
         "paycheck budget app",
         "paycheck budget template free",
         "paycheck budget sheet",
-        "paycheck budget tracker"
+        "paycheck budget planner free printable"
       ]
     },
     {
-      "keyword": "habit tracker printable",
-      "score": 25.2,
+      "keyword": "bi weekly budget",
+      "score": 27.8,
       "level": 0.04,
-      "momentum": 1.2,
-      "peak_month": "December",
-      "type": "Trackers",
-      "idea": "Habit tracker bundle",
-      "rising": [],
-      "suggestions": []
-    },
-    {
-      "keyword": "meal planner printable",
-      "score": 25.2,
-      "level": 0.04,
-      "momentum": 1.2,
+      "momentum": 1.33,
       "peak_month": "December",
       "type": "Planners",
-      "idea": "Weekly meal planner and grocery list",
+      "idea": "Bi-weekly paycheck budget planner",
       "rising": [],
       "suggestions": []
     },
     {
-      "keyword": "reading log printable",
-      "score": 23.0,
-      "level": 0.04,
-      "momentum": 1.09,
-      "peak_month": "January",
+      "keyword": "no spend challenge",
+      "score": 25.1,
+      "level": 0.19,
+      "momentum": 0.97,
+      "peak_month": "December",
       "type": "Trackers",
-      "idea": "Reading log and book tracker",
+      "idea": "No-spend challenge tracker",
+      "rising": [],
+      "suggestions": []
+    },
+    {
+      "keyword": "weekly planner printable",
+      "score": 24.3,
+      "level": 0.17,
+      "momentum": 0.96,
+      "peak_month": "December",
+      "type": "Planners",
+      "idea": "Weekly planner",
       "rising": [],
       "suggestions": []
     },
@@ -237,7 +245,7 @@
       "score": 20.0,
       "level": 0.0,
       "momentum": 1.0,
-      "peak_month": "",
+      "peak_month": "April",
       "type": "Trackers",
       "idea": "Sinking funds tracker set",
       "rising": [],
@@ -270,7 +278,7 @@
       "score": 20.0,
       "level": 0.0,
       "momentum": 1.0,
-      "peak_month": "August",
+      "peak_month": "",
       "type": "Worksheets",
       "idea": "Gratitude journal pages",
       "rising": [],
@@ -284,17 +292,6 @@
       "peak_month": "",
       "type": "Trackers",
       "idea": "Workout log",
-      "rising": [],
-      "suggestions": []
-    },
-    {
-      "keyword": "self care planner",
-      "score": 20.0,
-      "level": 0.0,
-      "momentum": 1.0,
-      "peak_month": "April",
-      "type": "Planners",
-      "idea": "Self-care planner",
       "rising": [],
       "suggestions": []
     },
@@ -314,7 +311,7 @@
       "score": 20.0,
       "level": 0.0,
       "momentum": 1.0,
-      "peak_month": "April",
+      "peak_month": "January",
       "type": "Planners",
       "idea": "Wedding planning checklist set",
       "rising": [],
@@ -332,13 +329,24 @@
       "suggestions": []
     },
     {
-      "keyword": "no spend challenge",
-      "score": 17.7,
-      "level": 0.13,
-      "momentum": 0.69,
-      "peak_month": "December",
+      "keyword": "reading log printable",
+      "score": 19.6,
+      "level": 0.04,
+      "momentum": 0.92,
+      "peak_month": "January",
       "type": "Trackers",
-      "idea": "No-spend challenge tracker",
+      "idea": "Reading log and book tracker",
+      "rising": [],
+      "suggestions": []
+    },
+    {
+      "keyword": "self care planner",
+      "score": 17.8,
+      "level": 0.0,
+      "momentum": 0.89,
+      "peak_month": "December",
+      "type": "Planners",
+      "idea": "Self-care planner",
       "rising": [],
       "suggestions": []
     }
